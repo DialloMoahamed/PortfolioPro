@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SahelDigital — Agence Web à Niamey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMobile()">✕</button>
+  <a href="#hero" onclick="closeMobile()">Accueil</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#portfolio" onclick="closeMobile()">Portfolio</a>
+  <a href="#tarifs" onclick="closeMobile()">Tarifs</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<nav id="navbar">
+  <div class="nav-logo">Sahel<span>Digital</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero">Accueil</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#tarifs">Tarifs</a></li>
+    <li><a href="#contact" class="nav-cta">Devis gratuit</a></li>
+  </ul>
+  <div class="burger" onclick="openMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">🌍 Agence Web — Niamey, Niger</div>
+    <h1 class="hero-title">
+      Votre présence<br>
+      <span class="accent">digitale</span><br>
+      commence ici.
+    </h1>
+    <p class="hero-sub">
+      Nous créons des sites web modernes, rapides et efficaces pour les entreprises et entrepreneurs du Niger. Du concept à la mise en ligne.
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/22700000000?text=Bonjour%20SahelDigital%20!%20Je%20voudrais%20un%20devis" class="btn-primary" target="_blank">
+        💬 Devis gratuit sur WhatsApp
+      </a>
+      <a href="#portfolio" class="btn-ghost">Voir nos réalisations →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Sites livrés</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><div class="stat-num">5j</div><div class="stat-label">Délai moyen</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Clients satisfaits</div></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-mockup">
+      <div class="mockup-bar"><span></span><span></span><span></span></div>
+      <div class="mockup-content">
+        <div class="mockup-nav"></div>
+        <div class="mockup-hero-block"></div>
+        <div class="mockup-cards">
+          <div class="mockup-card"></div>
+          <div class="mockup-card"></div>
+          <div class="mockup-card"></div>
+        </div>
+        <div class="mockup-line"></div>
+        <div class="mockup-line short"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-header">
+    <div class="section-tag">⚡ Ce qu'on fait</div>
+    <h2 class="section-title">Nos services</h2>
+    <p class="section-desc">Tout ce dont vous avez besoin pour exister en ligne</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card featured">
+      <div class="service-icon">🖥️</div>
+      <h3>Création de sites web</h3>
+      <p>Sites vitrines, landing pages, e-commerce — modernes, rapides et adaptés à tous les écrans.</p>
+      <ul class="service-list">
+        <li>Design sur mesure</li>
+        <li>Compatible mobile</li>
+        <li>Livré en 5 à 7 jours</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <h3>Maintenance & mises à jour</h3>
+      <p>Votre site reste toujours à jour, sécurisé et fonctionnel. On s'occupe de tout.</p>
+      <ul class="service-list">
+        <li>Mises à jour de contenu</li>
+        <li>Corrections rapides</li>
+        <li>Suivi mensuel</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌐</div>
+      <h3>Hébergement & domaine</h3>
+      <p>On s'occupe de votre nom de domaine et de l'hébergement de A à Z.</p>
+      <ul class="service-list">
+        <li>Nom de domaine .com</li>
+        <li>Hébergement sécurisé</li>
+        <li>SSL inclus</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📈</div>
+      <h3>Référencement Google</h3>
+      <p>Apparaissez en premier sur Google quand vos clients vous cherchent.</p>
+      <ul class="service-list">
+        <li>Optimisation SEO</li>
+        <li>Google My Business</li>
+        <li>Rapport mensuel</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="section-header">
+    <div class="section-tag">🎨 Nos réalisations</div>
+    <h2 class="section-title">Ce qu'on a déjà fait</h2>
+    <p class="section-desc">Des projets concrets livrés à des clients réels</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="portfolio-card featured-card">
+      <div class="portfolio-img" style="background:linear-gradient(135deg,#1a0a00,#3d1a00);">
+        <div class="portfolio-preview">
+          <div class="pp-nav"></div>
+          <div class="pp-hero" style="background:rgba(232,93,4,0.35);"></div>
+          <div class="pp-grid"><div class="pp-block"></div><div class="pp-block"></div></div>
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">Restaurant</div>
+        <div class="portfolio-name">Woudjoula</div>
+        <div class="portfolio-desc">Site vitrine avec menu, galerie, commande WhatsApp et zone de livraison. Livré en 5 jours.</div>
+        <div class="portfolio-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background:linear-gradient(135deg,#001a0f,#003d1a);">
+        <div class="portfolio-preview">
+          <div class="pp-nav"></div>
+          <div class="pp-hero" style="background:rgba(34,197,94,0.25);"></div>
+          <div class="pp-grid"><div class="pp-block"></div><div class="pp-block"></div></div>
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">Commerce</div>
+        <div class="portfolio-name">Votre projet ici</div>
+        <div class="portfolio-desc">Votre site pourrait figurer ici. Contactez-nous pour un devis gratuit sous 24h.</div>
+        <div class="portfolio-tech"><span>À venir</span></div>
+      </div>
+    </div>
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background:linear-gradient(135deg,#00101a,#00253d);">
+        <div class="portfolio-preview">
+          <div class="pp-nav"></div>
+          <div class="pp-hero" style="background:rgba(56,152,221,0.25);"></div>
+          <div class="pp-grid"><div class="pp-block"></div><div class="pp-block"></div></div>
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <div class="portfolio-tag">Service</div>
+        <div class="portfolio-name">Votre projet ici</div>
+        <div class="portfolio-desc">Rejoignez nos clients satisfaits. Devis gratuit en moins de 24h.</div>
+        <div class="portfolio-tech"><span>À venir</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tarifs">
+  <div class="section-header">
+    <div class="section-tag">💰 Tarifs clairs</div>
+    <h2 class="section-title">Des prix pour le Niger</h2>
+    <p class="section-desc">Pas de surprise, pas de frais cachés</p>
+  </div>
+  <div class="tarifs-grid">
+    <div class="tarif-card">
+      <div class="tarif-name">Starter</div>
+      <div class="tarif-price">50 000 <span>FCFA</span></div>
+      <div class="tarif-desc">Idéal pour démarrer votre présence en ligne</div>
+      <ul class="tarif-list">
+        <li>✅ Site 1 page</li>
+        <li>✅ Compatible mobile</li>
+        <li>✅ Bouton WhatsApp</li>
+        <li>✅ Livré en 3–5 jours</li>
+        <li>❌ Nom de domaine</li>
+        <li>❌ SEO avancé</li>
+      </ul>
+      <a href="https://wa.me/22700000000?text=Bonjour%20!%20Formule%20Starter" class="tarif-btn" target="_blank">Choisir Starter</a>
+    </div>
+    <div class="tarif-card popular">
+      <div class="tarif-badge">⭐ Le plus populaire</div>
+      <div class="tarif-name">Business</div>
+      <div class="tarif-price">100 000 <span>FCFA</span></div>
+      <div class="tarif-desc">Pour les entreprises qui veulent se démarquer</div>
+      <ul class="tarif-list">
+        <li>✅ Site 3–5 pages</li>
+        <li>✅ Compatible mobile</li>
+        <li>✅ Formulaire de contact</li>
+        <li>✅ Livré en 5–7 jours</li>
+        <li>✅ SEO de base</li>
+        <li>❌ Hébergement inclus</li>
+      </ul>
+      <a href="https://wa.me/22700000000?text=Bonjour%20!%20Formule%20Business" class="tarif-btn popular-btn" target="_blank">Choisir Business</a>
+    </div>
+    <div class="tarif-card">
+      <div class="tarif-name">Premium</div>
+      <div class="tarif-price">200 000 <span>FCFA</span></div>
+      <div class="tarif-desc">La solution complète clé en main</div>
+      <ul class="tarif-list">
+        <li>✅ Site complet</li>
+        <li>✅ Compatible mobile</li>
+        <li>✅ Domaine + hébergement 1 an</li>
+        <li>✅ Livré en 7–10 jours</li>
+        <li>✅ SEO avancé</li>
+        <li>✅ 1 mois de maintenance</li>
+      </ul>
+      <a href="https://wa.me/22700000000?text=Bonjour%20!%20Formule%20Premium" class="tarif-btn" target="_blank">Choisir Premium</a>
+    </div>
+  </div>
+  <div class="tarif-note">
+    💡 Projet spécial ? <a href="https://wa.me/22700000000" target="_blank">Contactez-nous</a> pour un devis personnalisé.
+  </div>
+</section>
+
+<section id="why">
+  <div class="why-grid">
+    <div class="why-text">
+      <div class="section-header" style="text-align:left;">
+        <div class="section-tag">🤝 Pourquoi nous</div>
+        <h2 class="section-title">Local, rapide,<br>professionnel</h2>
+      </div>
+      <div class="why-items">
+        <div class="why-item"><div class="why-icon">📍</div><div><div class="why-name">Basés à Niamey</div><div class="why-desc">On se déplace chez vous, on parle votre langue, on comprend votre marché.</div></div></div>
+        <div class="why-item"><div class="why-icon">⚡</div><div><div class="why-name">Livraison rapide</div><div class="why-desc">Votre site est en ligne en moins d'une semaine — pas en 2 mois.</div></div></div>
+        <div class="why-item"><div class="why-icon">💬</div><div><div class="why-name">Suivi WhatsApp</div><div class="why-desc">On vous répond rapidement. Pas de ticket, pas d'attente.</div></div></div>
+        <div class="why-item"><div class="why-icon">🔒</div><div><div class="why-name">Satisfaction garantie</div><div class="why-desc">On retravaille jusqu'à ce que vous soyez 100% satisfait.</div></div></div>
+      </div>
+    </div>
+    <div class="why-visual">
+      <div class="why-card">
+        <div class="why-card-top">
+          <div class="why-avatar">SD</div>
+          <div><div class="why-card-name">SahelDigital</div><div class="why-card-sub">Niamey, Niger 🇳🇪</div></div>
+        </div>
+        <div class="why-card-stats">
+          <div class="why-stat"><div class="why-stat-num">5j</div><div class="why-stat-label">Livraison</div></div>
+          <div class="why-stat"><div class="why-stat-num">24h</div><div class="why-stat-label">Réponse</div></div>
+          <div class="why-stat"><div class="why-stat-num">100%</div><div class="why-stat-label">Satisfait</div></div>
+        </div>
+        <a href="https://wa.me/22700000000" class="why-cta" target="_blank">💬 Nous contacter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-header">
+    <div class="section-tag">📞 Contact</div>
+    <h2 class="section-title">Parlons de votre projet</h2>
+    <p class="section-desc">Un devis gratuit en moins de 24h</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card"><div class="contact-icon">📱</div><div><div class="contact-label">WhatsApp</div><div class="contact-value"><a href="https://wa.me/22700000000" target="_blank">+227 XX XX XX XX</a></div></div></div>
+    <div class="contact-card"><div class="contact-icon">📍</div><div><div class="contact-label">Localisation</div><div class="contact-value">Niamey, Niger</div></div></div>
+    <div class="contact-card"><div class="contact-icon">🕐</div><div><div class="contact-label">Disponibilité</div><div class="contact-value">Lun–Sam : 8h – 20h</div></div></div>
+    <div class="contact-card"><div class="contact-icon">⚡</div><div><div class="contact-label">Délai de réponse</div><div class="contact-value">Moins de 24h</div></div></div>
+  </div>
+  <div class="whatsapp-cta">
+    <a href="https://wa.me/22700000000?text=Bonjour%20SahelDigital%20!%20Je%20voudrais%20un%20devis%20gratuit." class="btn-whatsapp" target="_blank">
+      💬 Demander un devis gratuit
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">SahelDigital 🌍</div>
+  <p class="footer-copy">© 2025 SahelDigital — Agence Web à Niamey, Niger</p>
+  <p class="footer-copy" style="font-size:.75rem;margin-top:.3rem;">Fait avec ❤️ au Niger</p>
+</footer>
+
+<a href="https://wa.me/22700000000?text=Bonjour%20SahelDigital%20!" class="wa-float" target="_blank">💬</a>
+
+<script>
+  function openMobile() {
+    document.getElementById('mobileMenu').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobile() {
+    document.getElementById('mobileMenu').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+  });
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.service-card,.portfolio-card,.tarif-card,.contact-card,.why-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity .5s ease, transform .5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
